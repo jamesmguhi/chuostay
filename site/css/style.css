@@ -2851,3 +2851,56 @@ textarea.form-control {
     padding: 0.35rem;
   }
 }
+
+/* Prevent embedded map iframes from painting above sticky header */
+.site-header {
+  z-index: 220;
+}
+
+.map-embed-wrap {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}
+
+/* Crisp heading & text contrast over deep wine/plum gradient sections */
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > h2,
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > h3,
+:root:not([data-preset]) main .section:not(.hero) .two-col > div > h2,
+:root:not([data-preset]) main .section:not(.hero) .two-col > div > h3,
+:root:not([data-preset]) #faq-heading,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > h2,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > h3,
+[data-preset="chuostay-teal"] main .section:not(.hero) .two-col > div > h2,
+[data-preset="chuostay-teal"] main .section:not(.hero) .two-col > div > h3,
+[data-preset="chuostay-teal"] #faq-heading {
+  color: #ffffff;
+  text-shadow: 0 1px 6px rgba(20, 4, 14, 0.35);
+}
+
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > p,
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > .bullet-list li,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > p,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > .bullet-list li {
+  color: #fdeaf0;
+}
+
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > .bullet-list a,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > .bullet-list a {
+  color: #fbcfe8;
+  text-decoration: underline;
+}
+
+:root:not([data-preset]) main .section:not(.hero) article:not(.card-panel) > .bullet-list a:hover,
+[data-preset="chuostay-teal"] main .section:not(.hero) article:not(.card-panel) > .bullet-list a:hover {
+  color: #ffffff;
+}
+
+/* Slightly more compact Back to Top button to avoid overlapping FAQ text */
+.back-to-top {
+  left: 0.9rem;
+  bottom: 0.9rem;
+  min-height: 38px;
+  padding: 0 0.8rem;
+  font-size: 0.8rem;
+}

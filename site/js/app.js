@@ -2066,6 +2066,23 @@
 
   /* About page: FAQ accordion + contact form validation */
   function initAboutPage() {
+    const aboutMapToggle = document.getElementById("about-map-toggle");
+    const aboutMapPanel = document.getElementById("about-map-panel");
+    if (aboutMapToggle && aboutMapPanel) {
+      aboutMapToggle.addEventListener("click", function () {
+        const isHidden = aboutMapPanel.hasAttribute("hidden");
+        if (isHidden) {
+          aboutMapPanel.removeAttribute("hidden");
+          aboutMapToggle.setAttribute("aria-expanded", "true");
+          aboutMapToggle.textContent = "Hide IAA Area Map";
+        } else {
+          aboutMapPanel.setAttribute("hidden", "");
+          aboutMapToggle.setAttribute("aria-expanded", "false");
+          aboutMapToggle.textContent = "Show IAA Area Map";
+        }
+      });
+    }
+
     const triggers = document.querySelectorAll(".faq-trigger");
     triggers.forEach(function (btn) {
       btn.addEventListener("click", function () {
