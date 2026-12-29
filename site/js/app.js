@@ -1206,7 +1206,7 @@
           ${listing.video ? `
           <h2 class="mt-3">Street &amp; Property Walkthrough Video</h2>
           <figure class="details-video-box">
-            <video id="walkthrough-video" class="details-video" controls muted playsinline preload="metadata" poster="${escapeHtml(listing.image || AREA_IMAGE_MAP[listing.area] || "assets/images/hostel-ubungo.svg")}">
+            <video id="walkthrough-video" class="details-video" controls muted playsinline preload="none" poster="${escapeHtml(listing.image || AREA_IMAGE_MAP[listing.area] || "assets/images/hostel-ubungo.svg")}">
               <source src="${escapeHtml(listing.video)}" type="video/mp4">
               Your browser does not support HTML5 video playback.
             </video>
