@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Courtyard apartment hostel surrounded by greenery">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e6073"/>
+      <stop offset="100%" stop-color="#8ec5cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky4)"/>
+  <rect x="0" y="380" width="800" height="120" fill="#2a5c46"/>
+  <!-- Building block -->
+  <rect x="110" y="130" width="580" height="270" rx="8" fill="#fbf9f5"/>
+  <rect x="98" y="114" width="604" height="22" rx="4" fill="#0f4c5c"/>
+  <!-- Top accent stripe -->
+  <rect x="110" y="255" width="580" height="12" fill="#d96b27"/>
+  <!-- Arched windows ground floor -->
+  <path d="M165 395 L165 320 A32 32 0 0 1 229 320 L229 395 Z" fill="#1e6073"/>
+  <path d="M275 395 L275 320 A32 32 0 0 1 339 320 L339 395 Z" fill="#0f4c5c"/>
+  <path d="M460 395 L460 320 A32 32 0 0 1 524 320 L524 395 Z" fill="#0f4c5c"/>
+  <path d="M570 395 L570 320 A32 32 0 0 1 634 320 L634 395 Z" fill="#1e6073"/>
+  <!-- Upper floor windows -->
+  <rect x="165" y="162" width="64" height="66" rx="4" fill="#2c7a8c"/>
+  <rect x="275" y="162" width="64" height="66" rx="4" fill="#f4d58d"/>
+  <rect x="368" y="162" width="64" height="66" rx="4" fill="#2c7a8c"/>
+  <rect x="460" y="162" width="64" height="66" rx="4" fill="#2c7a8c"/>
+  <rect x="570" y="162" width="64" height="66" rx="4" fill="#f4d58d"/>
+  <!-- Courtyard gate -->
+  <rect x="368" y="305" width="64" height="95" rx="4" fill="#d96b27"/>
+  <rect x="378" y="318" width="44" height="82" rx="2" fill="#0f4c5c"/>
+  <!-- Hedges -->
+  <ellipse cx="110" cy="400" rx="68" ry="30" fill="#1f6f4a"/>
+  <ellipse cx="690" cy="400" rx="74" ry="32" fill="#1f6f4a"/>
+  <!-- Path -->
+  <path d="M358 400 L442 400 L500 500 L300 500 Z" fill="#e6dfd3"/>
+  <rect x="24" y="24" width="210" height="32" rx="16" fill="rgba(10,53,64,0.78)"/>
+  <text x="129" y="45" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Sample Illustration</text>
+</svg>

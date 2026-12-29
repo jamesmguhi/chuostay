@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Details &amp; Semester Cost Calculator | ChuoStay</title>
+  <meta name="description" content="Inspect hostel amenities, calculate semester housing costs, and test a viewing inquiry form on ChuoStay.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" role="note">
+    <div class="container">
+      <p><strong>Demonstration Mode:</strong> Cost estimates use sample figures, and viewing inquiries are validated locally in your browser without sending data to a server.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M9.5 20v-6h5v6"></path>
+          </svg>
+        </span>
+        <span>Chuo<span class="brand-accent">Stay</span></span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="listings.html">Listings</a></li>
+          <li><a class="nav-link active" href="details.html" aria-current="page">Room Details</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link nav-link--cta" href="list-property.html">List Property</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">Listings</a></li>
+          <li id="details-breadcrumb-name" aria-current="page">Room Details</li>
+        </ol>
+      </nav>
+
+      <div id="details-root">
+        <article class="card-panel">
+          <h1>Loading sample listing details...</h1>
+          <p class="text-muted">If this message stays visible, please ensure JavaScript is enabled and return to <a href="listings.html">Listings</a>.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>ChuoStay</h2>
+          <p>A student housing discovery and semester cost estimation prototype built with vanilla HTML5, CSS3, and ES6+ JavaScript.</p>
+          <p class="mb-0"><em>All hostel entries are representative demonstration data.</em></p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Browse Listings</a></li>
+            <li><a href="details.html">Room Details</a></li>
+            <li><a href="list-property.html">List a Sample Property</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Coursework Info</h3>
+          <ul>
+            <li>Web Technologies Individual Project</li>
+            <li>Static Frontend Architecture</li>
+            <li>Email: <a href="mailto:jamesmguhi@gmail.com">jamesmguhi@gmail.com</a></li>
+            <li>Customer Care: <a href="tel:+255617770650">0617 770 650</a></li>
+            <li>Technician: <a href="tel:+255668070650">0668 070 650</a></li>
+            <li>Alternate Line: <a href="tel:+255798077650">0798 077 650</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ChuoStay Demo Project</span>
+        <span>Representative sample data &bull; No live bookings or payments</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

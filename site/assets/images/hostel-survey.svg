@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Quiet campus residence facade with study balcony">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a3540"/>
+      <stop offset="100%" stop-color="#286678"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky6)"/>
+  <circle cx="145" cy="95" r="34" fill="#f7c873" opacity="0.88"/>
+  <rect x="0" y="388" width="800" height="112" fill="#18323a"/>
+  <!-- Tall residence building -->
+  <rect x="190" y="100" width="420" height="300" rx="8" fill="#f7f4ef"/>
+  <rect x="176" y="84" width="448" height="20" rx="4" fill="#d96b27"/>
+  <!-- Three rows of windows -->
+  <rect x="230" y="132" width="68" height="54" rx="4" fill="#f4d58d"/>
+  <rect x="366" y="132" width="68" height="54" rx="4" fill="#2c7a8c"/>
+  <rect x="502" y="132" width="68" height="54" rx="4" fill="#2c7a8c"/>
+  <rect x="230" y="216" width="68" height="54" rx="4" fill="#2c7a8c"/>
+  <rect x="366" y="216" width="68" height="54" rx="4" fill="#f4d58d"/>
+  <rect x="502" y="216" width="68" height="54" rx="4" fill="#f4d58d"/>
+  <!-- Ground floor lobby -->
+  <rect x="325" y="302" width="150" height="98" rx="6" fill="#0f4c5c"/>
+  <rect x="342" y="318" width="52" height="82" rx="2" fill="#8ec5cf"/>
+  <rect x="406" y="318" width="52" height="82" rx="2" fill="#8ec5cf"/>
+  <!-- Lamps flanking door -->
+  <circle cx="305" cy="322" r="9" fill="#f7c873"/>
+  <circle cx="495" cy="322" r="9" fill="#f7c873"/>
+  <!-- Side bushes -->
+  <circle cx="135" cy="378" r="46" fill="#2a7b58"/>
+  <circle cx="665" cy="378" r="46" fill="#2a7b58"/>
+  <rect x="24" y="24" width="210" height="32" rx="16" fill="rgba(10,53,64,0.78)"/>
+  <text x="129" y="45" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Sample Illustration</text>
+</svg>

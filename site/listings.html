@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Hostel Listings &amp; Comparison | ChuoStay</title>
+  <meta name="description" content="Filter, sort, and compare representative student hostel listings side by side on ChuoStay.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" role="note">
+    <div class="container">
+      <p><strong>Demonstration Data:</strong> Listings below are fictional sample records. Entries you add via <em>List Property</em> are stored only in your browser's <code>localStorage</code>.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M9.5 20v-6h5v6"></path>
+          </svg>
+        </span>
+        <span>Chuo<span class="brand-accent">Stay</span></span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="listings.html" aria-current="page">Listings</a></li>
+          <li><a class="nav-link" href="details.html">Room Details</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link nav-link--cta" href="list-property.html">List Property</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Sample Arusha &amp; IAA Hostel Listings</h1>
+        <p>Filter representative student residences along TEMDO St, Nane Nane St, Mbingu Duniani St, TANESCO St, SDA St, and Lemala St. Check up to four rooms to compare them side by side below.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="filters-panel" aria-label="Filter hostel listings" onsubmit="return false;">
+          <div class="filters-grid">
+            <div class="form-group">
+              <label for="filter-query">Search</label>
+              <input id="filter-query" type="search" class="form-control" placeholder="Name, campus, or amenity...">
+            </div>
+
+            <div class="form-group">
+              <label for="filter-area">Street / Area</label>
+              <select id="filter-area" class="form-control">
+                <option value="">All IAA areas</option>
+                <option value="IAA Campus">IAA Campus (On-Campus)</option>
+                <option value="Njiro">Njiro</option>
+                <option value="Kikwakwaru">Kikwakwaru</option>
+                <option value="TEMDO St">TEMDO St</option>
+                <option value="Nane Nane St">Nane Nane St</option>
+                <option value="Mbingu Duniani St">Mbingu Duniani St</option>
+                <option value="TANESCO St">TANESCO St</option>
+                <option value="SDA St">SDA St</option>
+                <option value="Lemala St">Lemala St</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-room">Room Type</label>
+              <select id="filter-room" class="form-control">
+                <option value="">All room types</option>
+                <option value="Single Self-Contained">Single Self-Contained</option>
+                <option value="Double Room (Self-Contained)">Double Room (Self-Contained)</option>
+                <option value="Shared (2 Students)">Shared (2 Students)</option>
+                <option value="Studio">Studio</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-budget">Max Monthly Rent</label>
+              <select id="filter-budget" class="form-control">
+                <option value="0">Any budget</option>
+                <option value="150000">Up to TZS 150,000</option>
+                <option value="220000">Up to TZS 220,000</option>
+                <option value="270000">Up to TZS 270,000</option>
+                <option value="350000">Up to TZS 350,000</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-sort">Sort By</label>
+              <select id="filter-sort" class="form-control">
+                <option value="default">Featured order</option>
+                <option value="price-asc">Rent: Low to High</option>
+                <option value="price-desc">Rent: High to Low</option>
+                <option value="distance-asc">Nearest to Campus</option>
+              </select>
+            </div>
+
+            <button type="button" id="filter-reset" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+
+        <div id="filter-chips" class="filter-chips" aria-label="Active filters"></div>
+
+        <div id="listings-feedback" aria-live="polite"></div>
+
+        <div class="results-bar">
+          <strong id="results-count">Loading sample listings...</strong>
+          <div class="inline-actions">
+            <button type="button" id="saved-only-btn" class="btn btn-outline btn-sm saved-filter-btn" aria-pressed="false">Saved Only (<span id="saved-count-badge">0</span>)</button>
+            <a href="#comparison-section">Jump to Comparison Table &darr;</a>
+            <button type="button" id="print-compare-btn" class="btn btn-outline btn-sm">Print Comparison</button>
+          </div>
+        </div>
+
+        <div id="listings-grid" class="listings-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="comparison-section" class="section section--alt" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="compare-heading">Side-by-Side Room Comparison</h2>
+            <p class="section-subtitle" id="compare-count">2 selected for comparison (max 4)</p>
+          </div>
+          <button type="button" id="clear-compare-btn" class="btn btn-outline btn-sm">Clear Selection</button>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Hostel (Sample)</th>
+                <th scope="col">Area &amp; Distance</th>
+                <th scope="col">Room Type</th>
+                <th scope="col">Monthly Rent</th>
+                <th scope="col">Deposit</th>
+                <th scope="col">Est. Utilities</th>
+                <th scope="col">Semester Total</th>
+              </tr>
+            </thead>
+            <tbody id="compare-table-body">
+              <tr>
+                <td colspan="7">Select rooms above to compare estimated costs side by side.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="field-hint mt-2 mb-0">Semester Total formula: <code>(Monthly Rent × Months) + Deposit + (Monthly Utilities × Months)</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>ChuoStay</h2>
+          <p>A student housing discovery and semester cost estimation prototype built with vanilla HTML5, CSS3, and ES6+ JavaScript.</p>
+          <p class="mb-0"><em>All hostel entries are representative demonstration data.</em></p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Browse Listings</a></li>
+            <li><a href="details.html">Room Details</a></li>
+            <li><a href="list-property.html">List a Sample Property</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Coursework Info</h3>
+          <ul>
+            <li>Web Technologies Individual Project</li>
+            <li>Static Frontend Architecture</li>
+            <li>Email: <a href="mailto:jamesmguhi@gmail.com">jamesmguhi@gmail.com</a></li>
+            <li>Customer Care: <a href="tel:+255617770650">0617 770 650</a></li>
+            <li>Technician: <a href="tel:+255668070650">0668 070 650</a></li>
+            <li>Alternate Line: <a href="tel:+255798077650">0798 077 650</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ChuoStay Demo Project</span>
+        <span>Representative sample data &bull; No live bookings or payments</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

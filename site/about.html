@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Contact | ChuoStay</title>
+  <meta name="description" content="Learn about ChuoStay's mission, intended users, demonstration scope, FAQ, and feedback form.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" role="note">
+    <div class="container">
+      <p><strong>Academic Prototype:</strong> ChuoStay is an individual Web Technologies semester project demonstrating semantic HTML5, responsive CSS3, and vanilla ES6+ JavaScript.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M9.5 20v-6h5v6"></path>
+          </svg>
+        </span>
+        <span>Chuo<span class="brand-accent">Stay</span></span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="listings.html">Listings</a></li>
+          <li><a class="nav-link" href="details.html">Room Details</a></li>
+          <li><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link nav-link--cta" href="list-property.html">List Property</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>About ChuoStay &mdash; Arusha / IAA</h1>
+        <p>Helping students studying around the Institute of Accountancy Arusha (IAA) and Arusha town evaluate off-campus housing transparently by putting rent, deposits, utilities, and amenities side by side.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <article>
+          <h2>Project Purpose</h2>
+          <p>Finding reliable off-campus accommodation at the start of a semester is often fragmented across informal chats and posters. Students struggle to compare true total costs when rent, security deposits, and utilities are quoted separately.</p>
+          <p>ChuoStay demonstrates a clean, static web solution that organizes sample hostel options, computes full semester totals instantly, and lets visitors simulate adding sample listings in the browser.</p>
+
+          <h3 class="mt-3">Intended User Groups</h3>
+          <ul class="bullet-list">
+            <li><strong>University Students:</strong> First-year, continuing, and postgraduate students budgeting for off-campus rooms near campus.</li>
+            <li><strong>Hostel Caretakers &amp; Landlords:</strong> Property managers who want to present structured pricing and amenities clearly (simulated via the sample submission form).</li>
+          </ul>
+
+          <h3 class="mt-3">External Campus &amp; Area References</h3>
+          <p class="text-muted">Official external links for reference only (ChuoStay is not affiliated with these institutions):</p>
+          <ul class="bullet-list">
+            <li><a href="https://www.iaa.ac.tz/" target="_blank" rel="noopener noreferrer">Institute of Accountancy Arusha (IAA) &#8599;</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Institute+of+Accountancy+Arusha+Njiro+Tanzania" target="_blank" rel="noopener noreferrer">Njiro Hill &amp; IAA Surroundings (Google Maps) &#8599;</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Arusha+Tanzania" target="_blank" rel="noopener noreferrer">Arusha Town Area Map (Google Maps) &#8599;</a></li>
+          </ul>
+          <div class="map-embed-wrap mt-2">
+            <iframe
+              title="Google Map showing Institute of Accountancy Arusha (IAA) in Njiro, Arusha"
+              src="https://maps.google.com/maps?q=Institute+of+Accountancy+Arusha+Tanzania&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </article>
+
+        <article class="card-panel">
+          <h3>Site Overview</h3>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Page</th>
+                  <th scope="col">Primary Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="index.html">Home</a></th>
+                  <td>Quick search, featured hostels, and how it works</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="listings.html">Listings</a></th>
+                  <td>Filter, sort, and side-by-side comparison table</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="details.html">Room Details</a></th>
+                  <td>Amenities, live semester calculator, inquiry form</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="list-property.html">List Property</a></th>
+                  <td>Submit sample listings to <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="about.html">About</a></th>
+                  <td>Project scope, FAQ, and feedback form</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="faq-heading">
+      <div class="container two-col">
+        <div>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <div class="faq-list mt-2">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+                <span>Are the hostels on ChuoStay real, bookable rooms?</span>
+                <span aria-hidden="true">+</span>
+              </button>
+              <div id="faq-1" class="faq-panel">
+                <p class="mb-0">No. Every listing is clearly labeled representative sample/demonstration data created solely for the Web Technologies semester project.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>How is the semester total calculated?</span>
+                <span aria-hidden="true">+</span>
+              </button>
+              <div id="faq-2" class="faq-panel" hidden>
+                <p class="mb-0">The calculator uses <code>(monthly rent × months) + deposit + (monthly utilities × months)</code>. You can adjust the semester length and utilities on any room details page.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>Where are my submitted sample listings stored?</span>
+                <span aria-hidden="true">+</span>
+              </button>
+              <div id="faq-3" class="faq-panel" hidden>
+                <p class="mb-0">Only inside your own browser's <code>localStorage</code>. Nothing is sent to a backend database, and you can delete saved sample items at any time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="card-panel" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Send Feedback (Demo)</h2>
+          <p class="text-muted">Questions or suggestions about this prototype? Validation runs in-browser.</p>
+
+          <div id="contact-status" aria-live="polite"></div>
+
+          <form id="about-contact-form" novalidate>
+            <div class="form-group mb-2">
+              <label for="contact-name">Your Name</label>
+              <input id="contact-name" type="text" class="form-control" placeholder="e.g. Juma Mwinyi" required>
+              <span id="contact-name-error" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group mb-2">
+              <label for="contact-email">Email Address</label>
+              <input id="contact-email" type="email" class="form-control" placeholder="e.g. jamesmguhi@gmail.com" required>
+              <span id="contact-email-error" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group mb-2">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" class="form-control" required>
+                <option value="">Choose a topic</option>
+                <option value="General Feedback">General Feedback</option>
+                <option value="Usability & Accessibility">Usability &amp; Accessibility</option>
+                <option value="Cost Calculator">Cost Calculator</option>
+                <option value="Sample Listing Form">Sample Listing Form</option>
+              </select>
+              <span id="contact-topic-error" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group mb-3">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-control" placeholder="Share your feedback..." required></textarea>
+              <span id="contact-message-error" class="field-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Submit Feedback</button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>ChuoStay</h2>
+          <p>A student housing discovery and semester cost estimation prototype built with vanilla HTML5, CSS3, and ES6+ JavaScript.</p>
+          <p class="mb-0"><em>All hostel entries are representative demonstration data.</em></p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Browse Listings</a></li>
+            <li><a href="details.html">Room Details</a></li>
+            <li><a href="list-property.html">List a Sample Property</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Coursework Info</h3>
+          <ul>
+            <li>Web Technologies Individual Project</li>
+            <li>Static Frontend Architecture</li>
+            <li>Email: <a href="mailto:jamesmguhi@gmail.com">jamesmguhi@gmail.com</a></li>
+            <li>Customer Care: <a href="tel:+255617770650">0617 770 650</a></li>
+            <li>Technician: <a href="tel:+255668070650">0668 070 650</a></li>
+            <li>Alternate Line: <a href="tel:+255798077650">0798 077 650</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ChuoStay Demo Project</span>
+        <span>Representative sample data &bull; No live bookings or payments</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

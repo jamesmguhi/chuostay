@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Modern student hostel exterior with balcony and trees">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f4c5c"/>
+      <stop offset="100%" stop-color="#2c7a8c"/>
+    </linearGradient>
+    <linearGradient id="sun1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c873"/>
+      <stop offset="100%" stop-color="#e38c49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky1)"/>
+  <circle cx="650" cy="110" r="56" fill="url(#sun1)" opacity="0.9"/>
+  <path d="M0 370 Q200 320 400 360 T800 340 L800 500 L0 500 Z" fill="#175969" opacity="0.6"/>
+  <rect x="0" y="395" width="800" height="105" fill="#1c3b44"/>
+  <!-- Main hostel building -->
+  <rect x="130" y="160" width="420" height="250" rx="6" fill="#f7f4ef"/>
+  <rect x="120" y="146" width="440" height="18" rx="4" fill="#d96b27"/>
+  <!-- Second wing -->
+  <rect x="520" y="210" width="170" height="200" rx="4" fill="#e6e1d8"/>
+  <rect x="514" y="198" width="182" height="16" rx="4" fill="#b8541c"/>
+  <!-- Windows row 1 -->
+  <rect x="165" y="190" width="56" height="58" rx="4" fill="#1e6073"/>
+  <rect x="245" y="190" width="56" height="58" rx="4" fill="#1e6073"/>
+  <rect x="325" y="190" width="56" height="58" rx="4" fill="#1e6073"/>
+  <rect x="405" y="190" width="56" height="58" rx="4" fill="#f4d58d"/>
+  <!-- Window mullions -->
+  <line x1="193" y1="190" x2="193" y2="248" stroke="#f7f4ef" stroke-width="3"/>
+  <line x1="273" y1="190" x2="273" y2="248" stroke="#f7f4ef" stroke-width="3"/>
+  <line x1="353" y1="190" x2="353" y2="248" stroke="#f7f4ef" stroke-width="3"/>
+  <line x1="433" y1="190" x2="433" y2="248" stroke="#f7f4ef" stroke-width="3"/>
+  <!-- Balcony railing -->
+  <rect x="150" y="256" width="350" height="10" rx="2" fill="#0f4c5c"/>
+  <rect x="150" y="248" width="350" height="4" fill="#3a6b78"/>
+  <!-- Windows row 2 -->
+  <rect x="165" y="295" width="56" height="58" rx="4" fill="#1e6073"/>
+  <rect x="245" y="295" width="56" height="58" rx="4" fill="#f4d58d"/>
+  <rect x="405" y="295" width="56" height="58" rx="4" fill="#1e6073"/>
+  <!-- Entrance door -->
+  <rect x="320" y="300" width="66" height="110" rx="4" fill="#0f4c5c"/>
+  <rect x="330" y="312" width="46" height="42" rx="2" fill="#88c2cf"/>
+  <circle cx="372" cy="368" r="4" fill="#f4d58d"/>
+  <!-- Awning -->
+  <path d="M308 300 L398 300 L408 282 L298 282 Z" fill="#d96b27"/>
+  <!-- Wing windows -->
+  <rect x="550" y="240" width="44" height="48" rx="3" fill="#2c7a8c"/>
+  <rect x="615" y="240" width="44" height="48" rx="3" fill="#f4d58d"/>
+  <rect x="550" y="315" width="44" height="48" rx="3" fill="#2c7a8c"/>
+  <rect x="615" y="315" width="44" height="48" rx="3" fill="#2c7a8c"/>
+  <!-- Trees -->
+  <rect x="70" y="310" width="14" height="100" fill="#4f3728"/>
+  <circle cx="77" cy="290" r="46" fill="#2a7b58"/>
+  <circle cx="54" cy="308" r="28" fill="#1f5e43"/>
+  <rect x="716" y="325" width="14" height="85" fill="#4f3728"/>
+  <circle cx="723" cy="305" r="40" fill="#2a7b58"/>
+  <circle cx="748" cy="322" r="24" fill="#3a946c"/>
+  <!-- Walkway -->
+  <path d="M312 410 L394 410 L435 500 L270 500 Z" fill="#d8d2c5"/>
+  <!-- Sample label subtle -->
+  <rect x="24" y="24" width="210" height="32" rx="16" fill="rgba(10,53,64,0.72)"/>
+  <text x="129" y="45" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Sample Illustration</text>
+</svg>

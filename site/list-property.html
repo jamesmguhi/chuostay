@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List a Sample Property | ChuoStay</title>
+  <meta name="description" content="Submit a representative sample student hostel listing stored locally in your browser via localStorage.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" role="note">
+    <div class="container">
+      <p><strong>Local Demo Storage:</strong> Submitted entries are saved as <em>User Sample</em> records in your browser's <code>localStorage</code> only and are not published to a shared server.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M9.5 20v-6h5v6"></path>
+          </svg>
+        </span>
+        <span>Chuo<span class="brand-accent">Stay</span></span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="listings.html">Listings</a></li>
+          <li><a class="nav-link" href="details.html">Room Details</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link nav-link--cta active" href="list-property.html" aria-current="page">List Property</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Submit a Sample Hostel Listing</h1>
+        <p>Test how landlords or caretakers enter room details, pricing, and amenities. Valid entries are saved locally and immediately appear on the Listings page.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <section class="card-panel" aria-labelledby="form-heading">
+          <h2 id="form-heading">Sample Property Form</h2>
+          <p class="text-muted">Fields marked are validated inline before saving.</p>
+
+          <div id="submit-status" aria-live="polite"></div>
+
+          <form id="list-property-form" novalidate>
+            <div class="form-grid-2 mb-2">
+              <div class="form-group">
+                <label for="prop-name">Hostel / Residence Name</label>
+                <input id="prop-name" name="name" type="text" class="form-control" placeholder="e.g. Kijiji Scholar Annex" required>
+                <span id="prop-name-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-area">Street / Area (Around IAA)</label>
+                <select id="prop-area" name="area" class="form-control" required>
+                  <option value="">Select street / area</option>
+                  <option value="IAA Campus">IAA Campus (On-Campus)</option>
+                  <option value="Njiro">Njiro</option>
+                  <option value="Kikwakwaru">Kikwakwaru</option>
+                  <option value="TEMDO St">TEMDO St</option>
+                  <option value="Nane Nane St">Nane Nane St</option>
+                  <option value="Mbingu Duniani St">Mbingu Duniani St</option>
+                  <option value="TANESCO St">TANESCO St</option>
+                  <option value="SDA St">SDA St</option>
+                  <option value="Lemala St">Lemala St</option>
+                </select>
+                <span id="prop-area-error" class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-3 mb-2">
+              <div class="form-group">
+                <label for="prop-campus">Nearest Campus</label>
+                <input id="prop-campus" name="campus" type="text" class="form-control" placeholder="e.g. IAA Njiro Campus" required>
+                <span id="prop-campus-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-distance">Distance (km)</label>
+                <input id="prop-distance" name="distance" type="number" step="0.1" min="0.1" max="30" class="form-control" placeholder="e.g. 1.5" required>
+                <span id="prop-distance-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-room">Room Type</label>
+                <select id="prop-room" name="roomType" class="form-control" required>
+                  <option value="">Select type</option>
+                  <option value="Single Self-Contained">Single Self-Contained</option>
+                  <option value="Double Room (Self-Contained)">Double Room (Self-Contained)</option>
+                  <option value="Shared (2 Students)">Shared (2 Students)</option>
+                  <option value="Studio">Studio</option>
+                </select>
+                <span id="prop-room-error" class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-3 mb-2">
+              <div class="form-group">
+                <label for="prop-rent">Monthly Rent (TZS)</label>
+                <input id="prop-rent" name="rent" type="number" min="50000" step="5000" class="form-control" placeholder="e.g. 180000" required>
+                <span id="prop-rent-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-deposit">Deposit (TZS)</label>
+                <input id="prop-deposit" name="deposit" type="number" min="0" step="5000" class="form-control" placeholder="e.g. 180000" required>
+                <span id="prop-deposit-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-utilities">Monthly Utilities (TZS)</label>
+                <input id="prop-utilities" name="utilities" type="number" min="0" step="5000" class="form-control" placeholder="e.g. 25000" required>
+                <span id="prop-utilities-error" class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-2 mb-2">
+              <div class="form-group">
+                <label for="prop-months">Default Semester Length</label>
+                <select id="prop-months" name="months" class="form-control">
+                  <option value="3">3 months</option>
+                  <option value="4" selected>4 months (1 semester)</option>
+                  <option value="5">5 months</option>
+                  <option value="8">8 months (full year)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="prop-contact">Sample Contact Phone</label>
+                <input id="prop-contact" name="contact" type="tel" class="form-control" placeholder="e.g. 0617 770 650" required>
+                <span id="prop-contact-error" class="field-error" role="alert"></span>
+              </div>
+            </div>
+
+            <fieldset class="form-group mb-2" style="border: none; padding: 0; margin-left: 0; margin-right: 0;">
+              <legend style="font-size: 0.875rem; font-weight: 700; color: var(--color-primary-dark); margin-bottom: 0.45rem;">Amenities</legend>
+              <div class="checkbox-grid">
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="Wi-Fi"> Wi-Fi</label>
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="24/7 Security"> 24/7 Security</label>
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="Backup Water"> Backup Water</label>
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="Study Room"> Study Room</label>
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="CCTV"> CCTV</label>
+                <label class="checkbox-item"><input type="checkbox" name="amenities" value="Shared Kitchen"> Shared Kitchen</label>
+              </div>
+            </fieldset>
+
+            <div class="form-group mb-3">
+              <label for="prop-description">Short Description</label>
+              <textarea id="prop-description" name="description" class="form-control" placeholder="Describe the room, water/power setup, and nearby transport..." required></textarea>
+              <span id="prop-description-error" class="field-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-accent">Save Sample Listing</button>
+          </form>
+        </section>
+
+        <aside class="card-panel">
+          <div class="live-preview-box" aria-live="polite">
+            <h3>Live Semester Cost Preview</h3>
+            <p class="preview-sub">Updates as you enter rent, deposit, utilities, and months.</p>
+            <div class="calc-row">
+              <span>Rent (<span id="lp-months-label">4</span> mo.)</span>
+              <strong id="lp-rent-total">TZS 0</strong>
+            </div>
+            <div class="calc-row">
+              <span>Deposit (one-time)</span>
+              <strong id="lp-deposit-total">TZS 0</strong>
+            </div>
+            <div class="calc-row">
+              <span>Utilities (<span id="lp-util-months-label">4</span> mo.)</span>
+              <strong id="lp-util-total">TZS 0</strong>
+            </div>
+            <div class="calc-total">
+              <span>Estimated Total</span>
+              <span id="lp-grand-total">TZS 0</span>
+            </div>
+          </div>
+
+          <h2>How Sample Submission Works</h2>
+          <ol class="numbered-list">
+            <li>Fill in the fictional hostel name, area, room type, and pricing figures.</li>
+            <li>Client-side JavaScript validates required text, phone format, and numeric ranges.</li>
+            <li>Valid entries are saved to <code>localStorage</code> under your browser profile only.</li>
+            <li>Your entry appears on <a href="listings.html">Listings</a> and in the side-by-side comparison table.</li>
+          </ol>
+
+          <div class="callout callout--warn mt-2 mb-0">
+            <strong>Privacy &amp; Data Notice:</strong> Please use fictional contact details only. Do not enter personal IDs, banking details, or real tenants' private information.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="saved-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="saved-heading">Your Saved Sample Listings</h2>
+            <p class="section-subtitle">Entries stored in this browser's <code>localStorage</code>.</p>
+          </div>
+          <button type="button" id="clear-user-listings" class="btn btn-danger-outline btn-sm" style="display: none;">Clear All Saved</button>
+        </div>
+
+        <div id="user-listings-preview" aria-live="polite">
+          <p class="text-muted">No user-submitted sample listings saved in this browser yet.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>ChuoStay</h2>
+          <p>A student housing discovery and semester cost estimation prototype built with vanilla HTML5, CSS3, and ES6+ JavaScript.</p>
+          <p class="mb-0"><em>All hostel entries are representative demonstration data.</em></p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Browse Listings</a></li>
+            <li><a href="details.html">Room Details</a></li>
+            <li><a href="list-property.html">List a Sample Property</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Coursework Info</h3>
+          <ul>
+            <li>Web Technologies Individual Project</li>
+            <li>Static Frontend Architecture</li>
+            <li>Email: <a href="mailto:jamesmguhi@gmail.com">jamesmguhi@gmail.com</a></li>
+            <li>Customer Care: <a href="tel:+255617770650">0617 770 650</a></li>
+            <li>Technician: <a href="tel:+255668070650">0668 070 650</a></li>
+            <li>Alternate Line: <a href="tel:+255798077650">0798 077 650</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ChuoStay Demo Project</span>
+        <span>Representative sample data &bull; No live bookings or payments</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
