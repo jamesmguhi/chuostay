@@ -1206,19 +1206,13 @@
           ${listing.video ? `
           <h2 class="mt-3">Street &amp; Property Walkthrough Video</h2>
           <figure class="details-video-box">
-            <video id="walkthrough-video" class="details-video" controls muted playsinline preload="none" poster="${escapeHtml(listing.image || AREA_IMAGE_MAP[listing.area] || "assets/images/hostel-ubungo.svg")}">
+            <video id="walkthrough-video" class="details-video" controls playsinline preload="metadata" poster="${escapeHtml(listing.image || AREA_IMAGE_MAP[listing.area] || "assets/images/hostel-ubungo.svg")}">
               <source src="${escapeHtml(listing.video)}" type="video/mp4">
               Your browser does not support HTML5 video playback.
             </video>
-            <div class="video-audio-bar">
-              <span class="video-audio-note">Original audio is muted. Optional chill ambient track synthesized in-browser.</span>
-              <button type="button" id="ambient-audio-toggle" class="btn btn-outline btn-sm" aria-pressed="false">
-                Ambient Music: Off
-              </button>
-            </div>
             <figcaption class="hero-caption">
-              <span>${escapeHtml(listing.videoCaption || "Representative walkthrough clip (muted)")}</span>
-              <span>Local MP4 &bull; Muted</span>
+              <span>${escapeHtml(listing.videoCaption || "Representative walkthrough clip")}</span>
+              <span>Local MP4 &bull; Ambient Audio</span>
             </figcaption>
           </figure>
           ` : ""}
